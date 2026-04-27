@@ -1,0 +1,95 @@
+.leaderboard-page { padding: 0 48px 60px; max-width: 800px; margin: 0 auto; }
+
+.leaderboard-hero {
+  padding: 70px 0 40px;
+  text-align: center;
+}
+
+.leaderboard-hero h1 { font-size: 3rem; font-weight: 800; margin-bottom: 10px; }
+.leaderboard-hero h1 span { background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.leaderboard-hero p { color: var(--text-muted); }
+
+.leaderboard-list { display: flex; flex-direction: column; gap: 14px; }
+
+.leader-card {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: 16px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.leader-card:hover { transform: translateX(6px); border-color: rgba(229,9,20,0.3); }
+
+.leader-card.top-three { border-color: rgba(229,9,20,0.2); }
+
+.leader-rank { font-size: 1.6rem; width: 40px; text-align: center; }
+
+.leader-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: white;
+  flex-shrink: 0;
+}
+
+.leader-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.leader-name { font-weight: 700; font-size: 1rem; }
+.leader-title { color: var(--text-muted); font-size: 0.78rem; }
+
+.leader-count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.count-num {
+  font-size: 1.6rem;
+  font-weight: 800;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.count-label { color: var(--text-muted); font-size: 0.72rem; }
+
+.leader-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: rgba(255,255,255,0.05);
+}
+
+.leader-bar-fill {
+  height: 100%;
+  background: var(--gradient);
+  transition: width 0.8s ease;
+}
+
+.no-data { text-align: center; color: var(--text-muted); margin-top: 60px; font-size: 1.1rem; }
+
+@media (max-width: 768px) {
+  .leaderboard-page { padding: 0 20px 40px; }
+  .leaderboard-hero h1 { font-size: 2rem; }
+}

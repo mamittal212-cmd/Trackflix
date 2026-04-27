@@ -1,0 +1,19 @@
+.pt {
+  width: 100%;
+  opacity: 1;
+}
+
+.pt-animate {
+  animation: ptFade 0.3s ease forwards;
+}
+
+@keyframes ptFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

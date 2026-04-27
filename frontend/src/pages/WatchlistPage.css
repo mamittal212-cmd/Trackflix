@@ -1,0 +1,71 @@
+.watchlist-page {
+  padding: 0 40px 40px;
+}
+
+.watchlist-hero {
+  padding: 60px 0 40px;
+  text-align: center;
+}
+
+.watchlist-hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.watchlist-hero h1 span {
+  color: #e50914;
+}
+
+.watchlist-hero p {
+  color: #aaa;
+  font-size: 1.1rem;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.empty-watchlist {
+  text-align: center;
+  margin-top: 60px;
+  color: #aaa;
+}
+
+.empty-watchlist p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.empty-watchlist button {
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .watchlist-page {
+    padding: 0 16px 40px;
+  }
+
+  .watchlist-hero h1 {
+    font-size: 2rem;
+  }
+
+  .movies-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .movies-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
